@@ -7,8 +7,8 @@ there, and you can build automations ("when the school day starts, turn on the h
 
 **What you need**
 
-- The **Famalio app** (iPhone or Android) with the **Famalio Home** purchase. After the purchase
-  the app shows **Settings → Famalio Home**.
+- The **Famalio app** (iPhone; Android is coming soon), signed in and with a family. Famalio Home
+  is free in the app: **Settings → Famalio Home**.
 - **A place to run the server**: a **Home Assistant OS** box (easiest), **or** any **Linux
   machine** (mini PC, Raspberry Pi 4/5 with a 64-bit system, NAS, or a rented server).
 - About 20 minutes and a free [Tailscale](https://tailscale.com) account (a private, secure way
@@ -542,8 +542,7 @@ sudo docker compose logs famalio-server | grep -A1 "owner setup code"
 (The Linux installer prints the code in the terminal and the logs. The Home Assistant add-on
 shows it in its panel instead.)
 
-1. On your phone open the Famalio app: **Settings → Famalio Home → Home server connection**
-   (appears once your Home purchase is activated).
+1. On your phone open the Famalio app: **Settings → Famalio Home → Home server connection**.
 2. If the installer showed a QR code, tap **Scan setup code** and point the camera at it. The
    address and the code are filled in for you. Otherwise enter the **HTTPS server address** by
    hand and tap **Check connection**.
@@ -660,8 +659,8 @@ With Tailscale, also remove the device in the Tailscale admin console.
 
 ## FAQ
 
-**What does it cost?** The server software is free. You need the Famalio app and the
-**Famalio Home** purchase inside it. Tailscale's free plan is enough for a family; a domain
+**What does it cost?** The server software is free, and so is **Famalio Home** in the Famalio
+app; no purchase is needed. Tailscale's free plan is enough for a family; a domain
 (only for the `domain` mode) and the hardware are your own costs.
 
 **Does it work offline?** Phones keep their calendar on the device and sync when they reach the
