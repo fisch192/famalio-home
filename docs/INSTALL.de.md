@@ -9,8 +9,8 @@ auch dort und können Automationen auslösen.
 
 **Du brauchst**
 
-- Die **Famalio-App** (iPhone oder Android) mit gekauftem **Famalio Home** (in der App:
-  **Einstellungen → Famalio Home**).
+- Die **Famalio-App** (iPhone; Android folgt bald), angemeldet und mit einer Familie. Famalio Home
+  ist in der App kostenlos: **Einstellungen → Famalio Home**.
 - **Einen Ort für den Server**: ein **Home-Assistant-OS-Gerät** (am einfachsten) **oder** einen
   **Linux-Rechner** (Mini-PC, Raspberry Pi 4/5 mit 64-Bit-System, NAS oder gemieteter Server).
 - Etwa 20 Minuten und ein kostenloses [Tailscale](https://tailscale.com)-Konto (ein privater, sicherer
@@ -240,8 +240,8 @@ nie gleichzeitig betreiben.
 
 ## Häufige Fragen
 
-**Was kostet das?** Die Server-Software ist kostenlos. Du brauchst die Famalio-App und den Kauf **Famalio
-Home** in der App. Der kostenlose Tailscale-Tarif genügt für eine Familie; Domain (nur für `domain`) und
+**Was kostet das?** Die Server-Software ist kostenlos, und **Famalio Home** in der Famalio-App ebenfalls;
+ein Kauf ist nicht nötig. Der kostenlose Tailscale-Tarif genügt für eine Familie; Domain (nur für `domain`) und
 Hardware sind deine eigenen Kosten.
 
 **Funktioniert es offline?** Die Handys halten den Kalender auf dem Gerät und synchronisieren, sobald sie den
